@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sd-invoice-v4-1-1-login-dashboard-fix
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
